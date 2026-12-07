@@ -9,6 +9,12 @@ use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Errors produced by this component.
 #[derive(Debug, thiserror::Error)]
 pub enum AppEnvError {
@@ -214,7 +220,7 @@ pub fn builtin_profiles() -> ProfileStore {
             mode: "rw".into(),
         }],
         network: true,
-        workdir: Some(PathBuf::from("~")),
+        workdir: Some(home_dir()),
         description: "Terminal with home access".into(),
     });
     store
