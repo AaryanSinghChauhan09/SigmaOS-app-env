@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-env-maintenance
-description: Maintain SigmaOS-app-env (sigmaos): Maintain SigmaOS-app-env implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-app-env (sigmaos): Maintain SigmaOS-app-env implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-app-env Maintenance & Parity Skill
