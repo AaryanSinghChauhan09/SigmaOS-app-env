@@ -1,5 +1,6 @@
 [component]
 name = "app-env"
+description = "CLI for sigmaos-app-env"
 id = "sigmaos-app-env"
 kind = "component"
 license = "GPL-3.0-or-later"
