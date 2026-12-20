@@ -1,6 +1,6 @@
 # SigmaOS-app-env
 
-SigmaOS -app-env component.
+CLI for sigmaos-app-env.
 
 ## Overview
 
