@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -app-env component
+- **Description:** CLI for sigmaos-app-env
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `app-env` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
