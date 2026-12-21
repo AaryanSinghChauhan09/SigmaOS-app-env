@@ -4,7 +4,7 @@ CLI for sigmaos-app-env.
 
 ## Overview
 
-`SigmaOS-app-env` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-app-env` — CLI for sigmaos-app-env. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
