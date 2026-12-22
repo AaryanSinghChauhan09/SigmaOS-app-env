@@ -6,7 +6,7 @@ CLI for sigmaos-app-env
 
 SigmaOS-app-env is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-app-env`
 
 **Depends on:** (none)
 
