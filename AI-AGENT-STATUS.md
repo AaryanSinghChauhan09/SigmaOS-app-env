@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-app-env
-- **Description:** CLI for sigmaos-app-env
+- **Description:** Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands
 - **Implementation:** Rust — 2 source file(s), ~385 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

@@ -1,10 +1,10 @@
 # SigmaOS-app-env Component Wiki
 
-CLI for sigmaos-app-env
+Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands
 
 ## Overview
 
-SigmaOS-app-env is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-app-env`
 

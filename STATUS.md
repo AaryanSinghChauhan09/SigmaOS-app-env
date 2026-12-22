@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-app-env
+- **Description:** Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `app-env` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

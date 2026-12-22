@@ -1,6 +1,6 @@
 [component]
 name = "app-env"
-description = "CLI for sigmaos-app-env"
+description = "Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands"
 id = "sigmaos-app-env"
 kind = "component"
 license = "GPL-3.0-or-later"
