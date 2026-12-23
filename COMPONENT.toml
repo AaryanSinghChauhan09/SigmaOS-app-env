@@ -1,5 +1,5 @@
 [component]
-name = "app-env"
+name = "SigmaOS-app-env"
 description = "Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands"
 id = "sigmaos-app-env"
 kind = "component"
